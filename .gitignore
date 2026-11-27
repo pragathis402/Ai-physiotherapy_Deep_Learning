@@ -1,0 +1,11 @@
+# AI Physiotherapy Application Environment Variables
+FLASK_ENV=development
+FLASK_DEBUG=True
+SECRET_KEY=ai-physio-dev-secret-2024
+
+# Database
+DATABASE_URL=sqlite:///physiotherapy.db
+
+# Higgsfield AI (Replace with your actual API key)
+HIGGSFIELD_API_KEY=demo_key_replace_with_actual
+HIGGSFIELD_API_URL=https://api.higgsfield.ai/v1
